@@ -199,18 +199,7 @@ class _MapNearbyScreenState extends State<MapNearbyScreen>
       child: AppBar(
         backgroundColor: Colors.transparent,
         elevation: 0,
-        leading: IconButton(
-          icon: const Icon(
-            Icons.arrow_back_ios_new_rounded,
-            size: 18,
-            color: Colors.white,
-          ),
-          onPressed: () => Navigator.pop(context),
-        ),
-        title: Text(
-          'Profesionales cerca',
-          style: _ts(17, FontWeight.w700, Colors.white),
-        ),
+        automaticallyImplyLeading: false,
       ),
     ),
   );

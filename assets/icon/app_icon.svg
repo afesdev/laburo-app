@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo redondeado -->
+  <rect x="0" y="0" width="1024" height="1024" rx="220" fill="url(#bg)"/>
+
+  <!-- Brillo superior -->
+  <rect x="0" y="0" width="1024" height="512" rx="220" fill="url(#shine)"/>
+
+  <!-- Letra L — palo vertical -->
+  <rect x="288" y="200" width="160" height="580" rx="50" fill="white"/>
+
+  <!-- Letra L — palo horizontal -->
+  <rect x="288" y="624" width="460" height="156" rx="50" fill="white" opacity="0.95"/>
+
+  <!-- Punto decorativo esquina superior derecha -->
+  <circle cx="740" cy="284" r="58" fill="white" opacity="0.25"/>
+</svg>

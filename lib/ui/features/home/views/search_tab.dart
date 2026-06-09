@@ -217,7 +217,6 @@ class _DiscoverView extends StatelessWidget {
                   ]),
                   const SizedBox(height: 12),
                   Wrap(spacing: 8, runSpacing: 8, children: [
-                    _CercaChip(),
                     ...ciudades.map((c) => _QuickChip(
                       label: c.ciudad,
                       icon: Icons.location_on_rounded,
