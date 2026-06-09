@@ -175,7 +175,6 @@ class _MapNearbyScreenState extends State<MapNearbyScreen>
     return Scaffold(
       backgroundColor: _kSurface,
       extendBodyBehindAppBar: true,
-      appBar: _buildAppBar(),
       body: _loading
           ? const LoadingWidget()
           : _error != null
@@ -186,23 +185,6 @@ class _MapNearbyScreenState extends State<MapNearbyScreen>
     );
   }
 
-  PreferredSizeWidget _buildAppBar() => PreferredSize(
-    preferredSize: const Size.fromHeight(56),
-    child: Container(
-      decoration: const BoxDecoration(
-        gradient: LinearGradient(
-          colors: [_kPrimary, _kAccent],
-          begin: Alignment.centerLeft,
-          end: Alignment.centerRight,
-        ),
-      ),
-      child: AppBar(
-        backgroundColor: Colors.transparent,
-        elevation: 0,
-        automaticallyImplyLeading: false,
-      ),
-    ),
-  );
 
   Widget _errorView() => Center(
     child: Padding(

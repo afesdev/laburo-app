@@ -246,7 +246,7 @@ class _HeroSection extends StatelessWidget {
 
           // Cabecera
           Padding(
-            padding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
+            padding: EdgeInsets.fromLTRB(20, MediaQuery.of(context).padding.top + 12, 20, 0),
             child: Row(
               children: [
                 // Logo + saludo
@@ -257,18 +257,14 @@ class _HeroSection extends StatelessWidget {
                       // Nombre app
                       Row(
                         children: [
-                          Container(
-                            width: 32, height: 32,
-                            decoration: BoxDecoration(
-                              gradient: const LinearGradient(
-                                colors: [Color(0xFF6366F1), Color(0xFF4338CA)],
-                                begin: Alignment.topLeft,
-                                end: Alignment.bottomRight,
-                              ),
-                              borderRadius: BorderRadius.circular(10),
+                          ClipRRect(
+                            borderRadius: BorderRadius.circular(10),
+                            child: Image.asset(
+                              'assets/icon/app_icon.png',
+                              width: 32,
+                              height: 32,
+                              fit: BoxFit.cover,
                             ),
-                            child: const Icon(Icons.handyman_rounded,
-                                color: Colors.white, size: 17),
                           ),
                           const SizedBox(width: 9),
                           ShaderMask(
