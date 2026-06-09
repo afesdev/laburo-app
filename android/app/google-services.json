@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "887502841537",
+    "project_id": "oficiosapp-d065b",
+    "storage_bucket": "oficiosapp-d065b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887502841537:android:fe25257fc9fecdaea6d640",
+        "android_client_info": {
+          "package_name": "com.afesdev.oficiosapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD04TX-PMPY-pJ3Itu5iLizAPTKSdHjtW8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
