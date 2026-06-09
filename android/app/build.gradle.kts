@@ -8,7 +8,7 @@ plugins {
 }
 
 android {
-    namespace = "com.afesdev.oficiosapp"
+    namespace = "com.afesdev.laburo"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -24,7 +24,7 @@ android {
 
     defaultConfig {
         // applicationId debe coincidir con el package_name en google-services.json
-        applicationId = "com.afesdev.oficiosapp"
+        applicationId = "com.afesdev.laburo"
         minSdk = flutter.minSdkVersion   // mínimo para Firebase Messaging + flutter_local_notifications
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

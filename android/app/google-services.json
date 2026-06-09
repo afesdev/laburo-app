@@ -7,6 +7,25 @@
   "client": [
     {
       "client_info": {
+        "mobilesdk_app_id": "1:887502841537:android:13e8b6fd199d1129a6d640",
+        "android_client_info": {
+          "package_name": "com.afesdev.laburo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD04TX-PMPY-pJ3Itu5iLizAPTKSdHjtW8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
         "mobilesdk_app_id": "1:887502841537:android:fe25257fc9fecdaea6d640",
         "android_client_info": {
           "package_name": "com.afesdev.oficiosapp"

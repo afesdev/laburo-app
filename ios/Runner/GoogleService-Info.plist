@@ -9,7 +9,7 @@
 	<key>PLIST_VERSION</key>
 	<string>1</string>
 	<key>BUNDLE_ID</key>
-	<string>com.afesdev.oficiosapp</string>
+	<string>com.afesdev.laburo</string>
 	<key>PROJECT_ID</key>
 	<string>oficiosapp-d065b</string>
 	<key>STORAGE_BUCKET</key>
@@ -25,6 +25,6 @@
 	<key>IS_SIGNIN_ENABLED</key>
 	<true></true>
 	<key>GOOGLE_APP_ID</key>
-	<string>1:887502841537:ios:41bd474ab0f67f98a6d640</string>
+	<string>1:887502841537:ios:5ce75d40e2cecb37a6d640</string>
 </dict>
 </plist>
