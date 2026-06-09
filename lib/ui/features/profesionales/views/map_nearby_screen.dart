@@ -307,7 +307,7 @@ class _MapNearbyScreenState extends State<MapNearbyScreen>
 
         // ── Selector de radio ─────────────────────────────────────────────
         Positioned(
-          top: MediaQuery.of(context).padding.top + 64,
+          top: MediaQuery.of(context).padding.top + 12,
           left: 12,
           right: 12,
           child: Center(
